@@ -1,7 +1,7 @@
 # AI-Powered Real-Time Business Metrics Aggregator
 
 <!-- LAST_UPDATED_BADGE_START -->
-![Last Updated](https://img.shields.io/badge/Last%20Updated-2026--11--27%2013%3A08%20UTC-blue)
+![Last Updated](https://img.shields.io/badge/Last%20Updated-2026--11--30%2013%3A10%20UTC-blue)
 <!-- LAST_UPDATED_BADGE_END -->
 
 
@@ -146,27 +146,27 @@ This project demonstrates a full pipeline for ingesting, transforming, and analy
 <!-- DAILY_REPORT_START -->
 ## Daily Automated Market Summary
 
-- Last refresh (UTC): **2026-11-27 13:08:29**
+- Last refresh (UTC): **2026-11-30 13:10:06**
 - Tickers tracked: **20**
-- Average change: **-0.90%**
-- Median change: **-0.92%**
-- Top gainer: **META (+3.40%)**
-- Top loser: **SNDK (-5.57%)**
+- Average change: **+10.74%**
+- Median change: **+5.06%**
+- Top gainer: **AEHL (+80.67%)**
+- Top loser: **WLFI33251-USD (-20.32%)**
 
 ### Top Movers
 
 | Symbol | Name | Price | Change % |
 |---|---|---:|---:|
-| META | Meta Platforms, Inc. | 609.89 | +3.40% |
-| NQ=F | Nasdaq 100 Dec 26 | 26723.00 | +2.39% |
-| ES=F | E-Mini S&P 500 Dec 26 | 7315.50 | +1.66% |
-| YM=F | Mini Dow Jones Indus.-$5 Dec 26 | 50894.00 | +1.33% |
-| SPCX | Space Exploration Technologies  | 127.44 | +1.30% |
-| AAPL | Apple Inc. | 355.58 | +0.43% |
-| AVGO | Broadcom Inc. | 300.86 | -0.07% |
-| CRWV | CoreWeave, Inc. | 42.57 | -0.08% |
-| MRVL | Marvell Technology, Inc. | 130.93 | -0.49% |
-| QQQ | Invesco QQQ Trust, Series 1 | 633.93 | -0.65% |
+| AEHL | Antelope Enterprise Holdings Li | 12.90 | +80.67% |
+| SIDU | Sidus Space, Inc. | 1.07 | +30.17% |
+| LAES | SEALSQ Corp | 1.37 | +28.04% |
+| ARQQ | Arqit Quantum Inc. | 13.77 | +24.12% |
+| ANT | Anthropic, PBC | 91.88 | +10.98% |
+| TSLL | Direxion Daily TSLA Bull 2X ETF | 10.64 | +10.60% |
+| DRAM | Roundhill Memory ETF | 37.57 | +7.87% |
+| SKHY | SK hynix Inc. | 119.50 | +7.52% |
+| SLS | SELLAS Life Sciences Group, Inc | 13.66 | +6.97% |
+| TSLA | Tesla, Inc. | 400.00 | +5.22% |
 
 ### Daily Visuals
 
