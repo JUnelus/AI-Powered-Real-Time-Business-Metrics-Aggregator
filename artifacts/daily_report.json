@@ -1,16 +1,16 @@
 {
   "tickers_tracked": 20,
-  "avg_change_pct": 10.742903274,
-  "median_change_pct": 5.05974785,
-  "gainers": 18,
-  "losers": 2,
+  "avg_change_pct": 12.907297499999999,
+  "median_change_pct": 3.19304,
+  "gainers": 15,
+  "losers": 5,
   "top_gainer": {
-    "symbol": "AEHL",
-    "change_pct": 80.672264
+    "symbol": "CIRC",
+    "change_pct": 163.158
   },
   "top_loser": {
-    "symbol": "WLFI33251-USD",
-    "change_pct": -20.323742
+    "symbol": "CPRT",
+    "change_pct": -3.76506
   },
-  "generated_at": "2026-11-30T13:10:06.799648+00:00"
+  "generated_at": "2026-12-01T13:12:31.648570+00:00"
 }
