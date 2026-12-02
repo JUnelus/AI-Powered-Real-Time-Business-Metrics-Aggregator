@@ -1,7 +1,7 @@
 # AI-Powered Real-Time Business Metrics Aggregator
 
 <!-- LAST_UPDATED_BADGE_START -->
-![Last Updated](https://img.shields.io/badge/Last%20Updated-2026--12--01%2013%3A12%20UTC-blue)
+![Last Updated](https://img.shields.io/badge/Last%20Updated-2026--12--02%2013%3A12%20UTC-blue)
 <!-- LAST_UPDATED_BADGE_END -->
 
 
@@ -146,27 +146,27 @@ This project demonstrates a full pipeline for ingesting, transforming, and analy
 <!-- DAILY_REPORT_START -->
 ## Daily Automated Market Summary
 
-- Last refresh (UTC): **2026-12-01 13:12:31**
+- Last refresh (UTC): **2026-12-02 13:12:03**
 - Tickers tracked: **20**
-- Average change: **+12.91%**
-- Median change: **+3.19%**
-- Top gainer: **CIRC (+163.16%)**
-- Top loser: **CPRT (-3.77%)**
+- Average change: **+43.99%**
+- Median change: **+0.88%**
+- Top gainer: **JEM (+658.38%)**
+- Top loser: **SIG (-4.70%)**
 
 ### Top Movers
 
 | Symbol | Name | Price | Change % |
 |---|---|---:|---:|
-| CIRC | Circle8 Group, Inc. | 0.36 | +163.16% |
-| NLST | Netlist, Inc. Common Stock | 5.55 | +33.41% |
-| BE | Bloom Energy Corporation | 192.42 | +18.03% |
-| PANW | Palo Alto Networks, Inc. | 403.96 | +10.14% |
-| IREN | IREN LIMITED | 14.89 | +9.40% |
-| HUT | Hut 8 Corp. | 56.35 | +7.42% |
-| GOOG | Alphabet Inc. | 291.78 | +7.10% |
-| CBRS | Cerebras Systems Inc. | 99.56 | +5.65% |
-| RBRK | Rubrik, Inc. | 116.73 | +3.40% |
-| INFQ | Infleqtion, Inc. | 7.28 | +3.26% |
+| JEM | 707 Cayman Holdings Limited | 14.03 | +658.38% |
+| OMH | Ohmyhome Limited | 11.22 | +162.15% |
+| BNAI | Brand Engagement Network Inc. | 16.49 | +53.68% |
+| MRVL | Marvell Technology, Inc. | 153.67 | +6.03% |
+| ALAB | Astera Labs, Inc. | 226.33 | +3.23% |
+| RKT | Rocket Companies, Inc. | 15.07 | +3.15% |
+| GTLB | GitLab Inc. | 47.57 | +2.92% |
+| MDB | MongoDB, Inc. | 336.00 | +2.47% |
+| DIS | Walt Disney Company (The) | 130.98 | +1.86% |
+| CL=F | Crude Oil Jan 27 | 87.68 | +1.47% |
 
 ### Daily Visuals
 

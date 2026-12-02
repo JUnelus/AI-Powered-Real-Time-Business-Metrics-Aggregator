@@ -1,16 +1,16 @@
 {
   "tickers_tracked": 20,
-  "avg_change_pct": 12.907297499999999,
-  "median_change_pct": 3.19304,
-  "gainers": 15,
-  "losers": 5,
+  "avg_change_pct": 43.986334973,
+  "median_change_pct": 0.8765132,
+  "gainers": 11,
+  "losers": 9,
   "top_gainer": {
-    "symbol": "CIRC",
-    "change_pct": 163.158
+    "symbol": "JEM",
+    "change_pct": 658.378
   },
   "top_loser": {
-    "symbol": "CPRT",
-    "change_pct": -3.76506
+    "symbol": "SIG",
+    "change_pct": -4.70433
   },
-  "generated_at": "2026-12-01T13:12:31.648570+00:00"
+  "generated_at": "2026-12-02T13:12:03.206394+00:00"
 }
