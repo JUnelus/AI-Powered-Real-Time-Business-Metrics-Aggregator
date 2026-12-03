@@ -1,16 +1,16 @@
 {
   "tickers_tracked": 20,
-  "avg_change_pct": 43.986334973,
-  "median_change_pct": 0.8765132,
-  "gainers": 11,
-  "losers": 9,
+  "avg_change_pct": 2.4164864249999995,
+  "median_change_pct": 1.760035,
+  "gainers": 12,
+  "losers": 8,
   "top_gainer": {
-    "symbol": "JEM",
-    "change_pct": 658.378
+    "symbol": "LAES",
+    "change_pct": 35.5856
   },
   "top_loser": {
-    "symbol": "SIG",
-    "change_pct": -4.70433
+    "symbol": "BTC-USD",
+    "change_pct": -12.8938465
   },
-  "generated_at": "2026-12-02T13:12:03.206394+00:00"
+  "generated_at": "2026-12-03T13:11:28.391769+00:00"
 }

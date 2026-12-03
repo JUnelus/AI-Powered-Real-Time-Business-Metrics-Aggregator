@@ -1,7 +1,7 @@
 # AI-Powered Real-Time Business Metrics Aggregator
 
 <!-- LAST_UPDATED_BADGE_START -->
-![Last Updated](https://img.shields.io/badge/Last%20Updated-2026--12--02%2013%3A12%20UTC-blue)
+![Last Updated](https://img.shields.io/badge/Last%20Updated-2026--12--03%2013%3A11%20UTC-blue)
 <!-- LAST_UPDATED_BADGE_END -->
 
 
@@ -146,27 +146,27 @@ This project demonstrates a full pipeline for ingesting, transforming, and analy
 <!-- DAILY_REPORT_START -->
 ## Daily Automated Market Summary
 
-- Last refresh (UTC): **2026-12-02 13:12:03**
+- Last refresh (UTC): **2026-12-03 13:11:28**
 - Tickers tracked: **20**
-- Average change: **+43.99%**
-- Median change: **+0.88%**
-- Top gainer: **JEM (+658.38%)**
-- Top loser: **SIG (-4.70%)**
+- Average change: **+2.42%**
+- Median change: **+1.76%**
+- Top gainer: **LAES (+35.59%)**
+- Top loser: **BTC-USD (-12.89%)**
 
 ### Top Movers
 
 | Symbol | Name | Price | Change % |
 |---|---|---:|---:|
-| JEM | 707 Cayman Holdings Limited | 14.03 | +658.38% |
-| OMH | Ohmyhome Limited | 11.22 | +162.15% |
-| BNAI | Brand Engagement Network Inc. | 16.49 | +53.68% |
-| MRVL | Marvell Technology, Inc. | 153.67 | +6.03% |
-| ALAB | Astera Labs, Inc. | 226.33 | +3.23% |
-| RKT | Rocket Companies, Inc. | 15.07 | +3.15% |
-| GTLB | GitLab Inc. | 47.57 | +2.92% |
-| MDB | MongoDB, Inc. | 336.00 | +2.47% |
-| DIS | Walt Disney Company (The) | 130.98 | +1.86% |
-| CL=F | Crude Oil Jan 27 | 87.68 | +1.47% |
+| LAES | SEALSQ Corp | 3.01 | +35.59% |
+| QNT | Quantinuum Inc. | 43.99 | +12.19% |
+| QBTS | D-Wave Quantum Inc. | 9.38 | +6.59% |
+| RGTI | Rigetti Computing, Inc. | 10.36 | +4.44% |
+| IONQ | IonQ, Inc. | 28.79 | +3.23% |
+| ZS | Zscaler, Inc. | 264.94 | +2.73% |
+| CRWD | CrowdStrike Holdings, Inc. | 239.25 | +2.70% |
+| IBM | International Business Machines | 252.66 | +2.48% |
+| HOOD | Robinhood Markets, Inc. | 75.42 | +2.15% |
+| PANW | Palo Alto Networks, Inc. | 404.58 | +1.76% |
 
 ### Daily Visuals
 
