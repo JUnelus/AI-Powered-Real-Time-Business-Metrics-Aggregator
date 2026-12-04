@@ -1,9 +1,9 @@
 {
   "status": "pass",
-  "checked_at": "2026-12-03T13:11:27.829199+00:00",
+  "checked_at": "2026-12-04T13:09:08.024386+00:00",
   "freshness_max_age_hours": 36,
-  "latest_market_time": "2026-12-03T13:11:24+00:00",
-  "data_age_hours": 0.001,
+  "latest_market_time": "2026-12-04T12:59:07+00:00",
+  "data_age_hours": 0.167,
   "numeric_columns": {
     "regularMarketPrice": {
       "null_ratio": 0.0,
@@ -14,7 +14,7 @@
       "row_count": 20
     },
     "marketCap": {
-      "null_ratio": 0.05,
+      "null_ratio": 0.1,
       "row_count": 20
     }
   },

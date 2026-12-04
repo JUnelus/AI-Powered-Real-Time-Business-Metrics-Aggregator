@@ -1,7 +1,7 @@
 # AI-Powered Real-Time Business Metrics Aggregator
 
 <!-- LAST_UPDATED_BADGE_START -->
-![Last Updated](https://img.shields.io/badge/Last%20Updated-2026--12--03%2013%3A11%20UTC-blue)
+![Last Updated](https://img.shields.io/badge/Last%20Updated-2026--12--04%2013%3A09%20UTC-blue)
 <!-- LAST_UPDATED_BADGE_END -->
 
 
@@ -146,27 +146,27 @@ This project demonstrates a full pipeline for ingesting, transforming, and analy
 <!-- DAILY_REPORT_START -->
 ## Daily Automated Market Summary
 
-- Last refresh (UTC): **2026-12-03 13:11:28**
+- Last refresh (UTC): **2026-12-04 13:09:08**
 - Tickers tracked: **20**
-- Average change: **+2.42%**
-- Median change: **+1.76%**
-- Top gainer: **LAES (+35.59%)**
-- Top loser: **BTC-USD (-12.89%)**
+- Average change: **+6.95%**
+- Median change: **+0.78%**
+- Top gainer: **QXL (+107.46%)**
+- Top loser: **ALVO (-7.11%)**
 
 ### Top Movers
 
 | Symbol | Name | Price | Change % |
 |---|---|---:|---:|
-| LAES | SEALSQ Corp | 3.01 | +35.59% |
-| QNT | Quantinuum Inc. | 43.99 | +12.19% |
-| QBTS | D-Wave Quantum Inc. | 9.38 | +6.59% |
-| RGTI | Rigetti Computing, Inc. | 10.36 | +4.44% |
-| IONQ | IonQ, Inc. | 28.79 | +3.23% |
-| ZS | Zscaler, Inc. | 264.94 | +2.73% |
-| CRWD | CrowdStrike Holdings, Inc. | 239.25 | +2.70% |
-| IBM | International Business Machines | 252.66 | +2.48% |
-| HOOD | Robinhood Markets, Inc. | 75.42 | +2.15% |
-| PANW | Palo Alto Networks, Inc. | 404.58 | +1.76% |
+| QXL | Quantum X Labs Inc. | 4.17 | +107.46% |
+| SOXL | Direxion Daily Semiconductor Bu | 47.62 | +13.11% |
+| SNDK | Sandisk Corporation | 101.12 | +12.27% |
+| NBIS | Nebius Group N.V. | 114.85 | +12.25% |
+| AMD | Advanced Micro Devices, Inc. | 490.43 | +7.14% |
+| CRWV | CoreWeave, Inc. | 54.62 | +4.82% |
+| S | SentinelOne, Inc. | 26.58 | +3.71% |
+| ARM | Arm Holdings plc | 179.63 | +3.34% |
+| GEV | GE Vernova Inc. | 841.39 | +2.70% |
+| AVGO | Broadcom Inc. | 344.08 | +1.09% |
 
 ### Daily Visuals
 
