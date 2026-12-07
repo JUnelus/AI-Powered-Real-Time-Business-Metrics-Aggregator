@@ -1,16 +1,16 @@
 {
   "tickers_tracked": 20,
-  "avg_change_pct": 6.948982855,
-  "median_change_pct": 0.7797105,
-  "gainers": 11,
-  "losers": 9,
+  "avg_change_pct": -4.5547071055,
+  "median_change_pct": -2.01700895,
+  "gainers": 8,
+  "losers": 12,
   "top_gainer": {
-    "symbol": "QXL",
-    "change_pct": 107.463
+    "symbol": "BYND",
+    "change_pct": 22.30769
   },
   "top_loser": {
-    "symbol": "ALVO",
-    "change_pct": -7.10526
+    "symbol": "SITM",
+    "change_pct": -70.066345
   },
-  "generated_at": "2026-12-04T13:09:08.220448+00:00"
+  "generated_at": "2026-12-07T13:10:09.056187+00:00"
 }
