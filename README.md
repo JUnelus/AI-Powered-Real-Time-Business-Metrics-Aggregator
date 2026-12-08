@@ -1,7 +1,7 @@
 # AI-Powered Real-Time Business Metrics Aggregator
 
 <!-- LAST_UPDATED_BADGE_START -->
-![Last Updated](https://img.shields.io/badge/Last%20Updated-2026--12--07%2013%3A10%20UTC-blue)
+![Last Updated](https://img.shields.io/badge/Last%20Updated-2026--12--08%2013%3A09%20UTC-blue)
 <!-- LAST_UPDATED_BADGE_END -->
 
 
@@ -146,27 +146,27 @@ This project demonstrates a full pipeline for ingesting, transforming, and analy
 <!-- DAILY_REPORT_START -->
 ## Daily Automated Market Summary
 
-- Last refresh (UTC): **2026-12-07 13:10:09**
+- Last refresh (UTC): **2026-12-08 13:09:01**
 - Tickers tracked: **20**
-- Average change: **-4.55%**
-- Median change: **-2.02%**
-- Top gainer: **BYND (+22.31%)**
-- Top loser: **SITM (-70.07%)**
+- Average change: **+26.64%**
+- Median change: **-0.86%**
+- Top gainer: **AGXI (+480.88%)**
+- Top loser: **DPU (-16.80%)**
 
 ### Top Movers
 
 | Symbol | Name | Price | Change % |
 |---|---|---:|---:|
-| BYND | Beyond Meat, Inc. | 7.95 | +22.31% |
-| AMC | AMC Entertainment Holdings, Inc | 3.29 | +7.52% |
-| RBLX | Roblox Corporation | 59.74 | +4.62% |
-| LLY | Eli Lilly and Company | 1424.07 | +2.38% |
-| TTD | The Trade Desk, Inc. | 14.97 | +1.29% |
-| ^BSESN | S&P BSE SENSEX | 84478.13 | +0.82% |
-| SHOP | Shopify Inc. | 141.67 | +0.53% |
-| SLG | SL Green Realty Corp | 48.25 | +0.44% |
-| META | Meta Platforms, Inc. | 625.70 | -0.29% |
-| IQMX | IQM Quantum Computers Oyj | 9.04 | -1.95% |
+| AGXI | Ace Green Holdings, Inc. Common Stock | 130.00 | +480.88% |
+| JLHL | Julong Holding Limited | 9.42 | +122.85% |
+| META | Meta Platforms, Inc. | 650.60 | +3.98% |
+| CMCSA | Comcast Corporation | 25.16 | +2.90% |
+| AZO | AutoZone, Inc. | 3237.06 | +2.89% |
+| CSCO | Cisco Systems, Inc. | 110.64 | +1.08% |
+| MSTR | Strategy Inc | 65.07 | +1.04% |
+| T | AT&T Inc. | 22.98 | +0.35% |
+| JNJ | Johnson & Johnson | 267.91 | -0.14% |
+| TOL | Toll Brothers, Inc. | 144.64 | -0.63% |
 
 ### Daily Visuals
 

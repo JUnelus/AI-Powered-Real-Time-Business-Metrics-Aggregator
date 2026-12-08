@@ -1,16 +1,16 @@
 {
   "tickers_tracked": 20,
-  "avg_change_pct": -4.5547071055,
-  "median_change_pct": -2.01700895,
+  "avg_change_pct": 26.641686699999998,
+  "median_change_pct": -0.8581505,
   "gainers": 8,
   "losers": 12,
   "top_gainer": {
-    "symbol": "BYND",
-    "change_pct": 22.30769
+    "symbol": "AGXI",
+    "change_pct": 480.87582
   },
   "top_loser": {
-    "symbol": "SITM",
-    "change_pct": -70.066345
+    "symbol": "DPU",
+    "change_pct": -16.8033
   },
-  "generated_at": "2026-12-07T13:10:09.056187+00:00"
+  "generated_at": "2026-12-08T13:09:01.693375+00:00"
 }
