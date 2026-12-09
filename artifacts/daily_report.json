@@ -1,16 +1,16 @@
 {
   "tickers_tracked": 20,
-  "avg_change_pct": 26.641686699999998,
-  "median_change_pct": -0.8581505,
-  "gainers": 8,
-  "losers": 12,
+  "avg_change_pct": -1.513354073,
+  "median_change_pct": -0.017368629999999996,
+  "gainers": 10,
+  "losers": 10,
   "top_gainer": {
-    "symbol": "AGXI",
-    "change_pct": 480.87582
+    "symbol": "APP",
+    "change_pct": 11.3973
   },
   "top_loser": {
-    "symbol": "DPU",
-    "change_pct": -16.8033
+    "symbol": "OMSW",
+    "change_pct": -34.468086
   },
-  "generated_at": "2026-12-08T13:09:01.693375+00:00"
+  "generated_at": "2026-12-09T13:10:33.636842+00:00"
 }

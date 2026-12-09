@@ -1,7 +1,7 @@
 # AI-Powered Real-Time Business Metrics Aggregator
 
 <!-- LAST_UPDATED_BADGE_START -->
-![Last Updated](https://img.shields.io/badge/Last%20Updated-2026--12--08%2013%3A09%20UTC-blue)
+![Last Updated](https://img.shields.io/badge/Last%20Updated-2026--12--09%2013%3A10%20UTC-blue)
 <!-- LAST_UPDATED_BADGE_END -->
 
 
@@ -146,27 +146,27 @@ This project demonstrates a full pipeline for ingesting, transforming, and analy
 <!-- DAILY_REPORT_START -->
 ## Daily Automated Market Summary
 
-- Last refresh (UTC): **2026-12-08 13:09:01**
+- Last refresh (UTC): **2026-12-09 13:10:33**
 - Tickers tracked: **20**
-- Average change: **+26.64%**
-- Median change: **-0.86%**
-- Top gainer: **AGXI (+480.88%)**
-- Top loser: **DPU (-16.80%)**
+- Average change: **-1.51%**
+- Median change: **-0.02%**
+- Top gainer: **APP (+11.40%)**
+- Top loser: **OMSW (-34.47%)**
 
 ### Top Movers
 
 | Symbol | Name | Price | Change % |
 |---|---|---:|---:|
-| AGXI | Ace Green Holdings, Inc. Common Stock | 130.00 | +480.88% |
-| JLHL | Julong Holding Limited | 9.42 | +122.85% |
-| META | Meta Platforms, Inc. | 650.60 | +3.98% |
-| CMCSA | Comcast Corporation | 25.16 | +2.90% |
-| AZO | AutoZone, Inc. | 3237.06 | +2.89% |
-| CSCO | Cisco Systems, Inc. | 110.64 | +1.08% |
-| MSTR | Strategy Inc | 65.07 | +1.04% |
-| T | AT&T Inc. | 22.98 | +0.35% |
-| JNJ | Johnson & Johnson | 267.91 | -0.14% |
-| TOL | Toll Brothers, Inc. | 144.64 | -0.63% |
+| APP | Applovin Corporation | 433.38 | +11.40% |
+| MOD | Modexus Solutions, Inc. | 204.57 | +8.20% |
+| IBM | International Business Machines | 286.19 | +6.76% |
+| AVAV | AeroVironment, Inc. | 104.64 | +5.07% |
+| SNPS | Synopsys, Inc. | 419.81 | +4.98% |
+| MSFT | Microsoft Corporation | 476.88 | +3.99% |
+| NET | Cloudflare, Inc. | 376.00 | +3.78% |
+| PLAB | Photronics, Inc. | 25.30 | +1.04% |
+| CHWY | Chewy, Inc. | 20.57 | +0.83% |
+| AVGO | Broadcom Inc. | 312.04 | +0.59% |
 
 ### Daily Visuals
 
