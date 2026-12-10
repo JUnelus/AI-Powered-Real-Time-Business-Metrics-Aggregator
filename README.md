@@ -1,7 +1,7 @@
 # AI-Powered Real-Time Business Metrics Aggregator
 
 <!-- LAST_UPDATED_BADGE_START -->
-![Last Updated](https://img.shields.io/badge/Last%20Updated-2026--12--09%2013%3A10%20UTC-blue)
+![Last Updated](https://img.shields.io/badge/Last%20Updated-2026--12--10%2013%3A10%20UTC-blue)
 <!-- LAST_UPDATED_BADGE_END -->
 
 
@@ -146,27 +146,27 @@ This project demonstrates a full pipeline for ingesting, transforming, and analy
 <!-- DAILY_REPORT_START -->
 ## Daily Automated Market Summary
 
-- Last refresh (UTC): **2026-12-09 13:10:33**
+- Last refresh (UTC): **2026-12-10 13:10:48**
 - Tickers tracked: **20**
-- Average change: **-1.51%**
-- Median change: **-0.02%**
-- Top gainer: **APP (+11.40%)**
-- Top loser: **OMSW (-34.47%)**
+- Average change: **+28.14%**
+- Median change: **+1.89%**
+- Top gainer: **FAMI (+493.51%)**
+- Top loser: **RIVN (-8.70%)**
 
 ### Top Movers
 
 | Symbol | Name | Price | Change % |
 |---|---|---:|---:|
-| APP | Applovin Corporation | 433.38 | +11.40% |
-| MOD | Modexus Solutions, Inc. | 204.57 | +8.20% |
-| IBM | International Business Machines | 286.19 | +6.76% |
-| AVAV | AeroVironment, Inc. | 104.64 | +5.07% |
-| SNPS | Synopsys, Inc. | 419.81 | +4.98% |
-| MSFT | Microsoft Corporation | 476.88 | +3.99% |
-| NET | Cloudflare, Inc. | 376.00 | +3.78% |
-| PLAB | Photronics, Inc. | 25.30 | +1.04% |
-| CHWY | Chewy, Inc. | 20.57 | +0.83% |
-| AVGO | Broadcom Inc. | 312.04 | +0.59% |
+| FAMI | Farmmi, Inc. Ordinary Shares | 2.25 | +493.51% |
+| BYND | Beyond Meat, Inc. | 8.76 | +23.38% |
+| VKTX | Viking Therapeutics, Inc. | 34.95 | +13.07% |
+| MU | Micron Technology, Inc. | 739.08 | +11.13% |
+| PL | Planet Labs PBC | 11.82 | +9.44% |
+| CMG | Chipotle Mexican Grill, Inc. | 40.80 | +6.95% |
+| VNDA | Vanda Pharmaceuticals Inc. | 4.27 | +6.22% |
+| FEIM | Frequency Electronics, Inc. | 60.74 | +5.47% |
+| LAES | SEALSQ Corp | 3.06 | +4.44% |
+| GLD | SPDR Gold Shares | 352.71 | +2.35% |
 
 ### Daily Visuals
 
