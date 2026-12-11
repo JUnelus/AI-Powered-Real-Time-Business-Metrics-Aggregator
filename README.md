@@ -1,7 +1,7 @@
 # AI-Powered Real-Time Business Metrics Aggregator
 
 <!-- LAST_UPDATED_BADGE_START -->
-![Last Updated](https://img.shields.io/badge/Last%20Updated-2026--12--10%2013%3A10%20UTC-blue)
+![Last Updated](https://img.shields.io/badge/Last%20Updated-2026--12--11%2013%3A10%20UTC-blue)
 <!-- LAST_UPDATED_BADGE_END -->
 
 
@@ -146,27 +146,27 @@ This project demonstrates a full pipeline for ingesting, transforming, and analy
 <!-- DAILY_REPORT_START -->
 ## Daily Automated Market Summary
 
-- Last refresh (UTC): **2026-12-10 13:10:48**
+- Last refresh (UTC): **2026-12-11 13:10:42**
 - Tickers tracked: **20**
-- Average change: **+28.14%**
-- Median change: **+1.89%**
-- Top gainer: **FAMI (+493.51%)**
-- Top loser: **RIVN (-8.70%)**
+- Average change: **-2.36%**
+- Median change: **-2.16%**
+- Top gainer: **NIO (+7.36%)**
+- Top loser: **PFG (-8.71%)**
 
 ### Top Movers
 
 | Symbol | Name | Price | Change % |
 |---|---|---:|---:|
-| FAMI | Farmmi, Inc. Ordinary Shares | 2.25 | +493.51% |
-| BYND | Beyond Meat, Inc. | 8.76 | +23.38% |
-| VKTX | Viking Therapeutics, Inc. | 34.95 | +13.07% |
-| MU | Micron Technology, Inc. | 739.08 | +11.13% |
-| PL | Planet Labs PBC | 11.82 | +9.44% |
-| CMG | Chipotle Mexican Grill, Inc. | 40.80 | +6.95% |
-| VNDA | Vanda Pharmaceuticals Inc. | 4.27 | +6.22% |
-| FEIM | Frequency Electronics, Inc. | 60.74 | +5.47% |
-| LAES | SEALSQ Corp | 3.06 | +4.44% |
-| GLD | SPDR Gold Shares | 352.71 | +2.35% |
+| NIO | NIO Inc. | 2.48 | +7.36% |
+| PL | Planet Labs PBC | 12.36 | +4.57% |
+| APP | Applovin Corporation | 438.37 | +0.31% |
+| ES=F | E-Mini S&P 500 Dec 26 | 7049.75 | -0.05% |
+| META | Meta Platforms, Inc. | 649.34 | -0.28% |
+| GME | GameStop Corporation | 25.23 | -0.39% |
+| ARTV | Artiva Biotherapeutics, Inc. | 3.93 | -1.01% |
+| CVX | Chevron Corporation | 210.08 | -1.08% |
+| COST | Costco Wholesale Corporation | 1066.32 | -1.38% |
+| XOM | ExxonMobil Holdings Corporation | 161.01 | -1.41% |
 
 ### Daily Visuals
 
