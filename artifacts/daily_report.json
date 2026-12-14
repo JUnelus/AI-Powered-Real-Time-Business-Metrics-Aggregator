@@ -1,16 +1,16 @@
 {
   "tickers_tracked": 20,
-  "avg_change_pct": -2.3566737092,
-  "median_change_pct": -2.161184,
-  "gainers": 3,
-  "losers": 17,
+  "avg_change_pct": 2.7446937835,
+  "median_change_pct": 2.246722,
+  "gainers": 17,
+  "losers": 3,
   "top_gainer": {
-    "symbol": "NIO",
-    "change_pct": 7.35931
+    "symbol": "SHOP",
+    "change_pct": 10.314639
   },
   "top_loser": {
-    "symbol": "PFG",
-    "change_pct": -8.70941
+    "symbol": "BMY",
+    "change_pct": -1.80328
   },
-  "generated_at": "2026-12-11T13:10:42.260577+00:00"
+  "generated_at": "2026-12-14T13:11:20.730362+00:00"
 }

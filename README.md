@@ -1,7 +1,7 @@
 # AI-Powered Real-Time Business Metrics Aggregator
 
 <!-- LAST_UPDATED_BADGE_START -->
-![Last Updated](https://img.shields.io/badge/Last%20Updated-2026--12--11%2013%3A10%20UTC-blue)
+![Last Updated](https://img.shields.io/badge/Last%20Updated-2026--12--14%2013%3A11%20UTC-blue)
 <!-- LAST_UPDATED_BADGE_END -->
 
 
@@ -146,27 +146,27 @@ This project demonstrates a full pipeline for ingesting, transforming, and analy
 <!-- DAILY_REPORT_START -->
 ## Daily Automated Market Summary
 
-- Last refresh (UTC): **2026-12-11 13:10:42**
+- Last refresh (UTC): **2026-12-14 13:11:20**
 - Tickers tracked: **20**
-- Average change: **-2.36%**
-- Median change: **-2.16%**
-- Top gainer: **NIO (+7.36%)**
-- Top loser: **PFG (-8.71%)**
+- Average change: **+2.74%**
+- Median change: **+2.25%**
+- Top gainer: **SHOP (+10.31%)**
+- Top loser: **BMY (-1.80%)**
 
 ### Top Movers
 
 | Symbol | Name | Price | Change % |
 |---|---|---:|---:|
-| NIO | NIO Inc. | 2.48 | +7.36% |
-| PL | Planet Labs PBC | 12.36 | +4.57% |
-| APP | Applovin Corporation | 438.37 | +0.31% |
-| ES=F | E-Mini S&P 500 Dec 26 | 7049.75 | -0.05% |
-| META | Meta Platforms, Inc. | 649.34 | -0.28% |
-| GME | GameStop Corporation | 25.23 | -0.39% |
-| ARTV | Artiva Biotherapeutics, Inc. | 3.93 | -1.01% |
-| CVX | Chevron Corporation | 210.08 | -1.08% |
-| COST | Costco Wholesale Corporation | 1066.32 | -1.38% |
-| XOM | ExxonMobil Holdings Corporation | 161.01 | -1.41% |
+| SHOP | Shopify Inc. | 161.28 | +10.31% |
+| COHR | Coherent Corp. | 255.83 | +6.96% |
+| MU | Micron Technology, Inc. | 756.75 | +6.62% |
+| META | Meta Platforms, Inc. | 687.34 | +5.85% |
+| ANT | Anthropic, PBC | 121.64 | +4.68% |
+| SPCX | Space Exploration Technologies  | 144.76 | +3.98% |
+| GE | GE Aerospace | 346.19 | +3.34% |
+| NFLX | Netflix, Inc. | 61.89 | +3.17% |
+| RBLX | Roblox Corporation | 71.58 | +2.76% |
+| LEGN | Legend Biotech Corporation | 16.79 | +2.38% |
 
 ### Daily Visuals
 
