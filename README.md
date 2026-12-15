@@ -1,7 +1,7 @@
 # AI-Powered Real-Time Business Metrics Aggregator
 
 <!-- LAST_UPDATED_BADGE_START -->
-![Last Updated](https://img.shields.io/badge/Last%20Updated-2026--12--14%2013%3A11%20UTC-blue)
+![Last Updated](https://img.shields.io/badge/Last%20Updated-2026--12--15%2013%3A10%20UTC-blue)
 <!-- LAST_UPDATED_BADGE_END -->
 
 
@@ -146,27 +146,27 @@ This project demonstrates a full pipeline for ingesting, transforming, and analy
 <!-- DAILY_REPORT_START -->
 ## Daily Automated Market Summary
 
-- Last refresh (UTC): **2026-12-14 13:11:20**
+- Last refresh (UTC): **2026-12-15 13:10:50**
 - Tickers tracked: **20**
-- Average change: **+2.74%**
-- Median change: **+2.25%**
-- Top gainer: **SHOP (+10.31%)**
-- Top loser: **BMY (-1.80%)**
+- Average change: **+9.45%**
+- Median change: **-0.19%**
+- Top gainer: **ESYN (+217.39%)**
+- Top loser: **USAR (-15.20%)**
 
 ### Top Movers
 
 | Symbol | Name | Price | Change % |
 |---|---|---:|---:|
-| SHOP | Shopify Inc. | 161.28 | +10.31% |
-| COHR | Coherent Corp. | 255.83 | +6.96% |
-| MU | Micron Technology, Inc. | 756.75 | +6.62% |
-| META | Meta Platforms, Inc. | 687.34 | +5.85% |
-| ANT | Anthropic, PBC | 121.64 | +4.68% |
-| SPCX | Space Exploration Technologies  | 144.76 | +3.98% |
-| GE | GE Aerospace | 346.19 | +3.34% |
-| NFLX | Netflix, Inc. | 61.89 | +3.17% |
-| RBLX | Roblox Corporation | 71.58 | +2.76% |
-| LEGN | Legend Biotech Corporation | 16.79 | +2.38% |
+| ESYN | EnerSyn Global Inc. | 2.92 | +217.39% |
+| KODK | Eastman Kodak Company | 9.17 | +11.42% |
+| SNOW | Snowflake Inc. | 278.10 | +4.94% |
+| TSLA | Tesla, Inc. | 362.57 | +3.84% |
+| ORCL | Oracle Corporation | 98.60 | +1.46% |
+| RLAY | Relay Therapeutics, Inc. | 19.58 | +1.45% |
+| NET | Cloudflare, Inc. | 311.54 | +0.68% |
+| PFE | Pfizer, Inc. | 27.96 | +0.50% |
+| BP | BP p.l.c. | 41.94 | +0.38% |
+| KOD | Kodiak Sciences Inc | 119.04 | +0.33% |
 
 ### Daily Visuals
 
