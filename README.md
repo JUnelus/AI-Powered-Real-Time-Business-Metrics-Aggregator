@@ -1,7 +1,7 @@
 # AI-Powered Real-Time Business Metrics Aggregator
 
 <!-- LAST_UPDATED_BADGE_START -->
-![Last Updated](https://img.shields.io/badge/Last%20Updated-2026--12--15%2013%3A10%20UTC-blue)
+![Last Updated](https://img.shields.io/badge/Last%20Updated-2026--12--16%2013%3A07%20UTC-blue)
 <!-- LAST_UPDATED_BADGE_END -->
 
 
@@ -146,27 +146,27 @@ This project demonstrates a full pipeline for ingesting, transforming, and analy
 <!-- DAILY_REPORT_START -->
 ## Daily Automated Market Summary
 
-- Last refresh (UTC): **2026-12-15 13:10:50**
+- Last refresh (UTC): **2026-12-16 13:07:54**
 - Tickers tracked: **20**
-- Average change: **+9.45%**
-- Median change: **-0.19%**
-- Top gainer: **ESYN (+217.39%)**
-- Top loser: **USAR (-15.20%)**
+- Average change: **+9.53%**
+- Median change: **+1.14%**
+- Top gainer: **BZAI (+155.97%)**
+- Top loser: **GRAL (-11.19%)**
 
 ### Top Movers
 
 | Symbol | Name | Price | Change % |
 |---|---|---:|---:|
-| ESYN | EnerSyn Global Inc. | 2.92 | +217.39% |
-| KODK | Eastman Kodak Company | 9.17 | +11.42% |
-| SNOW | Snowflake Inc. | 278.10 | +4.94% |
-| TSLA | Tesla, Inc. | 362.57 | +3.84% |
-| ORCL | Oracle Corporation | 98.60 | +1.46% |
-| RLAY | Relay Therapeutics, Inc. | 19.58 | +1.45% |
-| NET | Cloudflare, Inc. | 311.54 | +0.68% |
-| PFE | Pfizer, Inc. | 27.96 | +0.50% |
-| BP | BP p.l.c. | 41.94 | +0.38% |
-| KOD | Kodiak Sciences Inc | 119.04 | +0.33% |
+| BZAI | Blaize Holdings, Inc. | 0.21 | +155.97% |
+| BYND | Beyond Meat, Inc. | 10.69 | +36.18% |
+| PRAX | Praxis Precision Medicines, Inc | 388.65 | +7.04% |
+| CBRS | Cerebras Systems Inc. | 108.97 | +6.80% |
+| ANT | Anthropic, PBC | 129.22 | +4.88% |
+| XENE | Xenon Pharmaceuticals Inc. | 42.33 | +2.00% |
+| AMD | Advanced Micro Devices, Inc. | 415.79 | +1.78% |
+| JBL | Jabil Inc. | 237.56 | +1.75% |
+| SPCX | Space Exploration Technologies  | 149.25 | +1.57% |
+| STM | STMicroelectronics N.V. | 39.96 | +1.22% |
 
 ### Daily Visuals
 
