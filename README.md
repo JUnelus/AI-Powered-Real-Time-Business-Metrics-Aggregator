@@ -1,7 +1,7 @@
 # AI-Powered Real-Time Business Metrics Aggregator
 
 <!-- LAST_UPDATED_BADGE_START -->
-![Last Updated](https://img.shields.io/badge/Last%20Updated-2026--12--16%2013%3A07%20UTC-blue)
+![Last Updated](https://img.shields.io/badge/Last%20Updated-2026--12--17%2013%3A07%20UTC-blue)
 <!-- LAST_UPDATED_BADGE_END -->
 
 
@@ -146,27 +146,27 @@ This project demonstrates a full pipeline for ingesting, transforming, and analy
 <!-- DAILY_REPORT_START -->
 ## Daily Automated Market Summary
 
-- Last refresh (UTC): **2026-12-16 13:07:54**
+- Last refresh (UTC): **2026-12-17 13:07:38**
 - Tickers tracked: **20**
-- Average change: **+9.53%**
-- Median change: **+1.14%**
-- Top gainer: **BZAI (+155.97%)**
-- Top loser: **GRAL (-11.19%)**
+- Average change: **+7.69%**
+- Median change: **+6.40%**
+- Top gainer: **LIDR (+82.56%)**
+- Top loser: **LVWR (-24.24%)**
 
 ### Top Movers
 
 | Symbol | Name | Price | Change % |
 |---|---|---:|---:|
-| BZAI | Blaize Holdings, Inc. | 0.21 | +155.97% |
-| BYND | Beyond Meat, Inc. | 10.69 | +36.18% |
-| PRAX | Praxis Precision Medicines, Inc | 388.65 | +7.04% |
-| CBRS | Cerebras Systems Inc. | 108.97 | +6.80% |
-| ANT | Anthropic, PBC | 129.22 | +4.88% |
-| XENE | Xenon Pharmaceuticals Inc. | 42.33 | +2.00% |
-| AMD | Advanced Micro Devices, Inc. | 415.79 | +1.78% |
-| JBL | Jabil Inc. | 237.56 | +1.75% |
-| SPCX | Space Exploration Technologies  | 149.25 | +1.57% |
-| STM | STMicroelectronics N.V. | 39.96 | +1.22% |
+| LIDR | AEye, Inc. | 1.07 | +82.56% |
+| CRWV | CoreWeave, Inc. | 47.16 | +14.36% |
+| SNDK | Sandisk Corporation | 92.01 | +11.87% |
+| AMD | Advanced Micro Devices, Inc. | 454.45 | +9.30% |
+| SMCI | Super Micro Computer, Inc. | 23.04 | +9.25% |
+| ARM | Arm Holdings plc | 170.79 | +9.17% |
+| NBIS | Nebius Group N.V. | 93.40 | +9.15% |
+| TE | T1 Energy Inc. | 1.08 | +8.00% |
+| MU | Micron Technology, Inc. | 801.79 | +7.87% |
+| FCEL | FuelCell Energy, Inc. | 8.02 | +6.51% |
 
 ### Daily Visuals
 

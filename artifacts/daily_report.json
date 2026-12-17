@@ -1,16 +1,16 @@
 {
   "tickers_tracked": 20,
-  "avg_change_pct": 9.529714982000002,
-  "median_change_pct": 1.1358000000000001,
-  "gainers": 15,
-  "losers": 5,
+  "avg_change_pct": 7.692351000000002,
+  "median_change_pct": 6.4042650000000005,
+  "gainers": 16,
+  "losers": 4,
   "top_gainer": {
-    "symbol": "BZAI",
-    "change_pct": 155.971
+    "symbol": "LIDR",
+    "change_pct": 82.5627
   },
   "top_loser": {
-    "symbol": "GRAL",
-    "change_pct": -11.1882
+    "symbol": "LVWR",
+    "change_pct": -24.2361
   },
-  "generated_at": "2026-12-16T13:07:54.159054+00:00"
+  "generated_at": "2026-12-17T13:07:38.425766+00:00"
 }
