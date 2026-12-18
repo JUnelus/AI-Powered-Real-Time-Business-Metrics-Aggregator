@@ -1,16 +1,16 @@
 {
   "tickers_tracked": 20,
-  "avg_change_pct": 7.692351000000002,
-  "median_change_pct": 6.4042650000000005,
-  "gainers": 16,
-  "losers": 4,
+  "avg_change_pct": 8.65729614,
+  "median_change_pct": 1.90801,
+  "gainers": 14,
+  "losers": 6,
   "top_gainer": {
-    "symbol": "LIDR",
-    "change_pct": 82.5627
+    "symbol": "MLGO",
+    "change_pct": 63.846
   },
   "top_loser": {
-    "symbol": "LVWR",
-    "change_pct": -24.2361
+    "symbol": "EJH",
+    "change_pct": -6.337461
   },
-  "generated_at": "2026-12-17T13:07:38.425766+00:00"
+  "generated_at": "2026-12-18T13:07:32.936959+00:00"
 }

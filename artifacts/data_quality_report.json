@@ -1,9 +1,9 @@
 {
   "status": "pass",
-  "checked_at": "2026-12-17T13:07:38.156354+00:00",
+  "checked_at": "2026-12-18T13:07:32.724622+00:00",
   "freshness_max_age_hours": 36,
-  "latest_market_time": "2026-12-16T21:04:25+00:00",
-  "data_age_hours": 16.054,
+  "latest_market_time": "2026-12-18T13:07:29+00:00",
+  "data_age_hours": 0.001,
   "numeric_columns": {
     "regularMarketPrice": {
       "null_ratio": 0.0,
