@@ -1,7 +1,7 @@
 # AI-Powered Real-Time Business Metrics Aggregator
 
 <!-- LAST_UPDATED_BADGE_START -->
-![Last Updated](https://img.shields.io/badge/Last%20Updated-2026--12--18%2013%3A07%20UTC-blue)
+![Last Updated](https://img.shields.io/badge/Last%20Updated-2026--12--21%2013%3A08%20UTC-blue)
 <!-- LAST_UPDATED_BADGE_END -->
 
 
@@ -146,27 +146,27 @@ This project demonstrates a full pipeline for ingesting, transforming, and analy
 <!-- DAILY_REPORT_START -->
 ## Daily Automated Market Summary
 
-- Last refresh (UTC): **2026-12-18 13:07:32**
+- Last refresh (UTC): **2026-12-21 13:08:48**
 - Tickers tracked: **20**
-- Average change: **+8.66%**
-- Median change: **+1.91%**
-- Top gainer: **MLGO (+63.85%)**
-- Top loser: **EJH (-6.34%)**
+- Average change: **+4.83%**
+- Median change: **+4.30%**
+- Top gainer: **RGTI (+17.42%)**
+- Top loser: **MLYS (-5.88%)**
 
 ### Top Movers
 
 | Symbol | Name | Price | Change % |
 |---|---|---:|---:|
-| MLGO | MicroAlgo, Inc. | 2.43 | +63.85% |
-| HOLO | MicroCloud Hologram Inc. | 1.21 | +39.08% |
-| WOLF | Wolfspeed, Inc. | 29.58 | +36.69% |
-| AGLT | Agility Robotics, Inc. | 12.73 | +23.83% |
-| MU | Micron Technology, Inc. | 859.81 | +7.24% |
-| SER | Serina Therapeutics, Inc. | 1.57 | +6.08% |
-| ANT | Anthropic, PBC | 137.50 | +4.64% |
-| DGXX | Digi Power X Inc. | 2.04 | +3.03% |
-| PANW | Palo Alto Networks, Inc. | 465.99 | +2.35% |
-| CCL | Carnival Corporation Ltd. | 29.34 | +2.30% |
+| RGTI | Rigetti Computing, Inc. | 13.21 | +17.42% |
+| ANT | Anthropic, PBC | 155.07 | +12.78% |
+| ONDS | Ondas Inc | 4.68 | +10.90% |
+| APP | Applovin Corporation | 491.71 | +9.25% |
+| XE | X-Energy, Inc. | 9.51 | +8.31% |
+| CRWV | CoreWeave, Inc. | 55.51 | +7.56% |
+| IREN | IREN LIMITED | 14.18 | +7.51% |
+| XPEV | XPeng Inc. | 9.35 | +6.01% |
+| NIO | NIO Inc. | 2.67 | +5.53% |
+| TSLA | Tesla, Inc. | 393.33 | +4.60% |
 
 ### Daily Visuals
 
