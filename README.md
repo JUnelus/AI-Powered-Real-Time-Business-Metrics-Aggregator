@@ -1,7 +1,7 @@
 # AI-Powered Real-Time Business Metrics Aggregator
 
 <!-- LAST_UPDATED_BADGE_START -->
-![Last Updated](https://img.shields.io/badge/Last%20Updated-2026--12--21%2013%3A08%20UTC-blue)
+![Last Updated](https://img.shields.io/badge/Last%20Updated-2026--12--22%2013%3A08%20UTC-blue)
 <!-- LAST_UPDATED_BADGE_END -->
 
 
@@ -146,27 +146,27 @@ This project demonstrates a full pipeline for ingesting, transforming, and analy
 <!-- DAILY_REPORT_START -->
 ## Daily Automated Market Summary
 
-- Last refresh (UTC): **2026-12-21 13:08:48**
+- Last refresh (UTC): **2026-12-22 13:08:10**
 - Tickers tracked: **20**
-- Average change: **+4.83%**
-- Median change: **+4.30%**
-- Top gainer: **RGTI (+17.42%)**
-- Top loser: **MLYS (-5.88%)**
+- Average change: **+2.74%**
+- Median change: **-0.13%**
+- Top gainer: **XRX (+42.67%)**
+- Top loser: **ALAB (-6.70%)**
 
 ### Top Movers
 
 | Symbol | Name | Price | Change % |
 |---|---|---:|---:|
-| RGTI | Rigetti Computing, Inc. | 13.21 | +17.42% |
-| ANT | Anthropic, PBC | 155.07 | +12.78% |
-| ONDS | Ondas Inc | 4.68 | +10.90% |
-| APP | Applovin Corporation | 491.71 | +9.25% |
-| XE | X-Energy, Inc. | 9.51 | +8.31% |
-| CRWV | CoreWeave, Inc. | 55.51 | +7.56% |
-| IREN | IREN LIMITED | 14.18 | +7.51% |
-| XPEV | XPeng Inc. | 9.35 | +6.01% |
-| NIO | NIO Inc. | 2.67 | +5.53% |
-| TSLA | Tesla, Inc. | 393.33 | +4.60% |
+| XRX | Xerox Holdings Corporation | 1.07 | +42.67% |
+| ASTS | AST SpaceMobile, Inc. | 32.83 | +16.75% |
+| RBLX | Roblox Corporation | 78.08 | +8.67% |
+| AVGO | Broadcom Inc. | 399.79 | +2.42% |
+| SOXS | Direxion Daily Semiconductor Be | 33.15 | +2.09% |
+| MP | MP Materials Corp. | 35.83 | +2.05% |
+| AMRZ | Amrize Ltd | 43.34 | +1.71% |
+| LEGN | Legend Biotech Corporation | 19.53 | +0.28% |
+| BRK-B | Berkshire Hathaway Inc. New | 577.74 | +0.27% |
+| LLY | Eli Lilly and Company | 1314.47 | -0.04% |
 
 ### Daily Visuals
 

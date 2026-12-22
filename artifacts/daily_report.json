@@ -1,16 +1,16 @@
 {
   "tickers_tracked": 20,
-  "avg_change_pct": 4.8346533350000005,
-  "median_change_pct": 4.303430349999999,
-  "gainers": 18,
-  "losers": 2,
+  "avg_change_pct": 2.73693683,
+  "median_change_pct": -0.1327682,
+  "gainers": 9,
+  "losers": 11,
   "top_gainer": {
-    "symbol": "RGTI",
-    "change_pct": 17.422222
+    "symbol": "XRX",
+    "change_pct": 42.6667
   },
   "top_loser": {
-    "symbol": "MLYS",
-    "change_pct": -5.882353
+    "symbol": "ALAB",
+    "change_pct": -6.70351
   },
-  "generated_at": "2026-12-21T13:08:48.768820+00:00"
+  "generated_at": "2026-12-22T13:08:10.523208+00:00"
 }
