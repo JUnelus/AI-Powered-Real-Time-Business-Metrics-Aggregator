@@ -1,7 +1,7 @@
 # AI-Powered Real-Time Business Metrics Aggregator
 
 <!-- LAST_UPDATED_BADGE_START -->
-![Last Updated](https://img.shields.io/badge/Last%20Updated-2026--12--22%2013%3A08%20UTC-blue)
+![Last Updated](https://img.shields.io/badge/Last%20Updated-2026--12--23%2013%3A08%20UTC-blue)
 <!-- LAST_UPDATED_BADGE_END -->
 
 
@@ -146,27 +146,27 @@ This project demonstrates a full pipeline for ingesting, transforming, and analy
 <!-- DAILY_REPORT_START -->
 ## Daily Automated Market Summary
 
-- Last refresh (UTC): **2026-12-22 13:08:10**
+- Last refresh (UTC): **2026-12-23 13:08:05**
 - Tickers tracked: **20**
-- Average change: **+2.74%**
-- Median change: **-0.13%**
-- Top gainer: **XRX (+42.67%)**
-- Top loser: **ALAB (-6.70%)**
+- Average change: **+6.06%**
+- Median change: **+4.71%**
+- Top gainer: **UAMY (+36.24%)**
+- Top loser: **CDNS (-13.86%)**
 
 ### Top Movers
 
 | Symbol | Name | Price | Change % |
 |---|---|---:|---:|
-| XRX | Xerox Holdings Corporation | 1.07 | +42.67% |
-| ASTS | AST SpaceMobile, Inc. | 32.83 | +16.75% |
-| RBLX | Roblox Corporation | 78.08 | +8.67% |
-| AVGO | Broadcom Inc. | 399.79 | +2.42% |
-| SOXS | Direxion Daily Semiconductor Be | 33.15 | +2.09% |
-| MP | MP Materials Corp. | 35.83 | +2.05% |
-| AMRZ | Amrize Ltd | 43.34 | +1.71% |
-| LEGN | Legend Biotech Corporation | 19.53 | +0.28% |
-| BRK-B | Berkshire Hathaway Inc. New | 577.74 | +0.27% |
-| LLY | Eli Lilly and Company | 1314.47 | -0.04% |
+| UAMY | United States Antimony Corporat | 2.97 | +36.24% |
+| ZEC-USD | Zcash USD | 734.08 | +21.00% |
+| NB | NioCorp Developments Ltd. | 2.54 | +17.05% |
+| ALOY | REalloys Inc. | 3.95 | +15.16% |
+| MP | MP Materials Corp. | 40.83 | +13.95% |
+| USAR | USA Rare Earth, Inc. | 5.58 | +7.31% |
+| CRML | Critical Metals Corp. | 2.52 | +6.78% |
+| MSTR | Strategy Inc | 61.51 | +6.09% |
+| IBIT | iShares Bitcoin Trust ETF | 26.59 | +5.22% |
+| BTC-USD | Bitcoin USD | 47259.56 | +4.78% |
 
 ### Daily Visuals
 

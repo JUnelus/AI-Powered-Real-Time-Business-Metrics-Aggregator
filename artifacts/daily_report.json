@@ -1,16 +1,16 @@
 {
   "tickers_tracked": 20,
-  "avg_change_pct": 2.73693683,
-  "median_change_pct": -0.1327682,
-  "gainers": 9,
-  "losers": 11,
+  "avg_change_pct": 6.058203865000001,
+  "median_change_pct": 4.71059315,
+  "gainers": 16,
+  "losers": 4,
   "top_gainer": {
-    "symbol": "XRX",
-    "change_pct": 42.6667
+    "symbol": "UAMY",
+    "change_pct": 36.2385
   },
   "top_loser": {
-    "symbol": "ALAB",
-    "change_pct": -6.70351
+    "symbol": "CDNS",
+    "change_pct": -13.8643
   },
-  "generated_at": "2026-12-22T13:08:10.523208+00:00"
+  "generated_at": "2026-12-23T13:08:05.973436+00:00"
 }
