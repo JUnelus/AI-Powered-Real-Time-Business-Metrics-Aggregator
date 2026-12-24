@@ -1,7 +1,7 @@
 # AI-Powered Real-Time Business Metrics Aggregator
 
 <!-- LAST_UPDATED_BADGE_START -->
-![Last Updated](https://img.shields.io/badge/Last%20Updated-2026--12--23%2013%3A08%20UTC-blue)
+![Last Updated](https://img.shields.io/badge/Last%20Updated-2026--12--24%2013%3A07%20UTC-blue)
 <!-- LAST_UPDATED_BADGE_END -->
 
 
@@ -146,27 +146,27 @@ This project demonstrates a full pipeline for ingesting, transforming, and analy
 <!-- DAILY_REPORT_START -->
 ## Daily Automated Market Summary
 
-- Last refresh (UTC): **2026-12-23 13:08:05**
+- Last refresh (UTC): **2026-12-24 13:07:50**
 - Tickers tracked: **20**
-- Average change: **+6.06%**
-- Median change: **+4.71%**
-- Top gainer: **UAMY (+36.24%)**
-- Top loser: **CDNS (-13.86%)**
+- Average change: **+4.44%**
+- Median change: **+1.47%**
+- Top gainer: **GPRO (+56.12%)**
+- Top loser: **CMRC (-5.39%)**
 
 ### Top Movers
 
 | Symbol | Name | Price | Change % |
 |---|---|---:|---:|
-| UAMY | United States Antimony Corporat | 2.97 | +36.24% |
-| ZEC-USD | Zcash USD | 734.08 | +21.00% |
-| NB | NioCorp Developments Ltd. | 2.54 | +17.05% |
-| ALOY | REalloys Inc. | 3.95 | +15.16% |
-| MP | MP Materials Corp. | 40.83 | +13.95% |
-| USAR | USA Rare Earth, Inc. | 5.58 | +7.31% |
-| CRML | Critical Metals Corp. | 2.52 | +6.78% |
-| MSTR | Strategy Inc | 61.51 | +6.09% |
-| IBIT | iShares Bitcoin Trust ETF | 26.59 | +5.22% |
-| BTC-USD | Bitcoin USD | 47259.56 | +4.78% |
+| GPRO | GoPro, Inc. | 0.73 | +56.12% |
+| ANT | Anthropic, PBC | 152.91 | +10.92% |
+| CRWV | CoreWeave, Inc. | 55.74 | +6.64% |
+| SMCI | Super Micro Computer, Inc. | 27.40 | +5.47% |
+| OPEN | Opendoor Technologies Inc | 1.17 | +4.46% |
+| BMNR | BitMine Immersion Technologies, | 13.25 | +4.08% |
+| WYFI | WhiteFiber, Inc. | 9.17 | +3.27% |
+| AVGO | Broadcom Inc. | 399.65 | +2.75% |
+| NFLX | Netflix, Inc. | 64.75 | +2.45% |
+| GE | GE Aerospace | 356.07 | +2.35% |
 
 ### Daily Visuals
 

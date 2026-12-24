@@ -1,16 +1,16 @@
 {
   "tickers_tracked": 20,
-  "avg_change_pct": 6.058203865000001,
-  "median_change_pct": 4.71059315,
+  "avg_change_pct": 4.436627,
+  "median_change_pct": 1.471488,
   "gainers": 16,
   "losers": 4,
   "top_gainer": {
-    "symbol": "UAMY",
-    "change_pct": 36.2385
+    "symbol": "GPRO",
+    "change_pct": 56.1163
   },
   "top_loser": {
-    "symbol": "CDNS",
-    "change_pct": -13.8643
+    "symbol": "CMRC",
+    "change_pct": -5.38573
   },
-  "generated_at": "2026-12-23T13:08:05.973436+00:00"
+  "generated_at": "2026-12-24T13:07:50.423823+00:00"
 }
