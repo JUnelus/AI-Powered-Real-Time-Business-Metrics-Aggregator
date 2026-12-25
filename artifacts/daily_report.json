@@ -1,16 +1,16 @@
 {
   "tickers_tracked": 20,
-  "avg_change_pct": 4.436627,
-  "median_change_pct": 1.471488,
-  "gainers": 16,
-  "losers": 4,
+  "avg_change_pct": 2.6417164724999997,
+  "median_change_pct": 0.7874682550000001,
+  "gainers": 14,
+  "losers": 6,
   "top_gainer": {
-    "symbol": "GPRO",
-    "change_pct": 56.1163
+    "symbol": "AGLT",
+    "change_pct": 22.8336
   },
   "top_loser": {
-    "symbol": "CMRC",
-    "change_pct": -5.38573
+    "symbol": "KLAC",
+    "change_pct": -1.40144
   },
-  "generated_at": "2026-12-24T13:07:50.423823+00:00"
+  "generated_at": "2026-12-25T13:07:49.210514+00:00"
 }

@@ -1,7 +1,7 @@
 # AI-Powered Real-Time Business Metrics Aggregator
 
 <!-- LAST_UPDATED_BADGE_START -->
-![Last Updated](https://img.shields.io/badge/Last%20Updated-2026--12--24%2013%3A07%20UTC-blue)
+![Last Updated](https://img.shields.io/badge/Last%20Updated-2026--12--25%2013%3A07%20UTC-blue)
 <!-- LAST_UPDATED_BADGE_END -->
 
 
@@ -146,27 +146,27 @@ This project demonstrates a full pipeline for ingesting, transforming, and analy
 <!-- DAILY_REPORT_START -->
 ## Daily Automated Market Summary
 
-- Last refresh (UTC): **2026-12-24 13:07:50**
+- Last refresh (UTC): **2026-12-25 13:07:49**
 - Tickers tracked: **20**
-- Average change: **+4.44%**
-- Median change: **+1.47%**
-- Top gainer: **GPRO (+56.12%)**
-- Top loser: **CMRC (-5.39%)**
+- Average change: **+2.64%**
+- Median change: **+0.79%**
+- Top gainer: **AGLT (+22.83%)**
+- Top loser: **KLAC (-1.40%)**
 
 ### Top Movers
 
 | Symbol | Name | Price | Change % |
 |---|---|---:|---:|
-| GPRO | GoPro, Inc. | 0.73 | +56.12% |
-| ANT | Anthropic, PBC | 152.91 | +10.92% |
-| CRWV | CoreWeave, Inc. | 55.74 | +6.64% |
-| SMCI | Super Micro Computer, Inc. | 27.40 | +5.47% |
-| OPEN | Opendoor Technologies Inc | 1.17 | +4.46% |
-| BMNR | BitMine Immersion Technologies, | 13.25 | +4.08% |
-| WYFI | WhiteFiber, Inc. | 9.17 | +3.27% |
-| AVGO | Broadcom Inc. | 399.65 | +2.75% |
-| NFLX | Netflix, Inc. | 64.75 | +2.45% |
-| GE | GE Aerospace | 356.07 | +2.35% |
+| AGLT | Agility Robotics, Inc. | 17.86 | +22.83% |
+| ONDS | Ondas Inc | 5.17 | +10.00% |
+| ZEC-USD | Zcash USD | 809.46 | +6.96% |
+| XRP-USD | XRP USD | 0.82 | +3.58% |
+| BTC-USD | Bitcoin USD | 49798.86 | +2.62% |
+| SOL-USD | Solana USD | 61.79 | +2.27% |
+| ^TWII | TSEC CAPITALIZATION WEIGHTED ST | 38040.02 | +2.06% |
+| ETH-USD | Ethereum USD | 1592.94 | +1.71% |
+| ^GDAXI | DAX                           P | 26305.62 | +1.41% |
+| ^DJI | Dow Jones Industrial Average | 50539.15 | +0.86% |
 
 ### Daily Visuals
 
