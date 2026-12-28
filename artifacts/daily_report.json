@@ -1,16 +1,16 @@
 {
   "tickers_tracked": 20,
-  "avg_change_pct": 2.6417164724999997,
-  "median_change_pct": 0.7874682550000001,
-  "gainers": 14,
-  "losers": 6,
+  "avg_change_pct": 0.12186604000000001,
+  "median_change_pct": 0.01401261999999999,
+  "gainers": 10,
+  "losers": 10,
   "top_gainer": {
-    "symbol": "AGLT",
-    "change_pct": 22.8336
+    "symbol": "USAR",
+    "change_pct": 4.725079
   },
   "top_loser": {
-    "symbol": "KLAC",
-    "change_pct": -1.40144
+    "symbol": "SOXL",
+    "change_pct": -3.196
   },
-  "generated_at": "2026-12-25T13:07:49.210514+00:00"
+  "generated_at": "2026-12-28T13:09:07.021841+00:00"
 }
