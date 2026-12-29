@@ -1,16 +1,16 @@
 {
   "tickers_tracked": 20,
-  "avg_change_pct": 0.12186604000000001,
-  "median_change_pct": 0.01401261999999999,
-  "gainers": 10,
-  "losers": 10,
+  "avg_change_pct": 9.083852349999999,
+  "median_change_pct": 0.477592,
+  "gainers": 12,
+  "losers": 8,
   "top_gainer": {
-    "symbol": "USAR",
-    "change_pct": 4.725079
+    "symbol": "BDAI",
+    "change_pct": 82.5758
   },
   "top_loser": {
-    "symbol": "SOXL",
-    "change_pct": -3.196
+    "symbol": "MRNA",
+    "change_pct": -6.394
   },
-  "generated_at": "2026-12-28T13:09:07.021841+00:00"
+  "generated_at": "2026-12-29T13:07:58.208933+00:00"
 }

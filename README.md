@@ -1,7 +1,7 @@
 # AI-Powered Real-Time Business Metrics Aggregator
 
 <!-- LAST_UPDATED_BADGE_START -->
-![Last Updated](https://img.shields.io/badge/Last%20Updated-2026--12--28%2013%3A09%20UTC-blue)
+![Last Updated](https://img.shields.io/badge/Last%20Updated-2026--12--29%2013%3A07%20UTC-blue)
 <!-- LAST_UPDATED_BADGE_END -->
 
 
@@ -146,27 +146,27 @@ This project demonstrates a full pipeline for ingesting, transforming, and analy
 <!-- DAILY_REPORT_START -->
 ## Daily Automated Market Summary
 
-- Last refresh (UTC): **2026-12-28 13:09:07**
+- Last refresh (UTC): **2026-12-29 13:07:58**
 - Tickers tracked: **20**
-- Average change: **+0.12%**
-- Median change: **+0.01%**
-- Top gainer: **USAR (+4.73%)**
-- Top loser: **SOXL (-3.20%)**
+- Average change: **+9.08%**
+- Median change: **+0.48%**
+- Top gainer: **BDAI (+82.58%)**
+- Top loser: **MRNA (-6.39%)**
 
 ### Top Movers
 
 | Symbol | Name | Price | Change % |
 |---|---|---:|---:|
-| USAR | USA Rare Earth, Inc. | 6.09 | +4.73% |
-| SOXS | Direxion Daily Semiconductor Be | 36.97 | +2.95% |
-| ANT | Anthropic, PBC | 157.05 | +2.71% |
-| CRWV | CoreWeave, Inc. | 57.05 | +2.35% |
-| SPY | State Street SPDR S&P 500 ETF T | 740.23 | +0.79% |
-| NVDA | NVIDIA Corporation | 141.83 | +0.72% |
-| QQQ | Invesco QQQ Trust, Series 1 | 680.84 | +0.53% |
-| SNDK | Sandisk Corporation | 87.46 | +0.17% |
-| PLTR | Palantir Technologies Inc. | 208.16 | +0.16% |
-| SPCX | Space Exploration Technologies  | 155.15 | +0.15% |
+| BDAI | Biddance AI Systems, Inc. | 2.41 | +82.58% |
+| XRX | Xerox Holdings Corporation | 1.77 | +35.11% |
+| GPRO | GoPro, Inc. | 0.90 | +25.86% |
+| TMC | TMC the metals company Inc. | 2.57 | +18.43% |
+| NLST | Netlist, Inc. | 6.25 | +17.04% |
+| LZM | Lifezone Metals Limited | 4.24 | +10.99% |
+| YOU | Clear Secure, Inc. | 58.12 | +6.54% |
+| AVAH | Aveanna Healthcare Holdings Inc | 13.30 | +1.99% |
+| AVGO | Broadcom Inc. | 404.12 | +1.44% |
+| RBRK | Rubrik, Inc. | 143.73 | +0.64% |
 
 ### Daily Visuals
 
