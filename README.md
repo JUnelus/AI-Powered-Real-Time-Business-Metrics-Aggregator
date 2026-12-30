@@ -1,7 +1,7 @@
 # AI-Powered Real-Time Business Metrics Aggregator
 
 <!-- LAST_UPDATED_BADGE_START -->
-![Last Updated](https://img.shields.io/badge/Last%20Updated-2026--12--29%2013%3A07%20UTC-blue)
+![Last Updated](https://img.shields.io/badge/Last%20Updated-2026--12--30%2013%3A07%20UTC-blue)
 <!-- LAST_UPDATED_BADGE_END -->
 
 
@@ -146,27 +146,27 @@ This project demonstrates a full pipeline for ingesting, transforming, and analy
 <!-- DAILY_REPORT_START -->
 ## Daily Automated Market Summary
 
-- Last refresh (UTC): **2026-12-29 13:07:58**
+- Last refresh (UTC): **2026-12-30 13:07:39**
 - Tickers tracked: **20**
-- Average change: **+9.08%**
-- Median change: **+0.48%**
-- Top gainer: **BDAI (+82.58%)**
-- Top loser: **MRNA (-6.39%)**
+- Average change: **+1.05%**
+- Median change: **+0.89%**
+- Top gainer: **S (+5.02%)**
+- Top loser: **USO (-1.75%)**
 
 ### Top Movers
 
 | Symbol | Name | Price | Change % |
 |---|---|---:|---:|
-| BDAI | Biddance AI Systems, Inc. | 2.41 | +82.58% |
-| XRX | Xerox Holdings Corporation | 1.77 | +35.11% |
-| GPRO | GoPro, Inc. | 0.90 | +25.86% |
-| TMC | TMC the metals company Inc. | 2.57 | +18.43% |
-| NLST | Netlist, Inc. | 6.25 | +17.04% |
-| LZM | Lifezone Metals Limited | 4.24 | +10.99% |
-| YOU | Clear Secure, Inc. | 58.12 | +6.54% |
-| AVAH | Aveanna Healthcare Holdings Inc | 13.30 | +1.99% |
-| AVGO | Broadcom Inc. | 404.12 | +1.44% |
-| RBRK | Rubrik, Inc. | 143.73 | +0.64% |
+| S | SentinelOne, Inc. | 36.58 | +5.02% |
+| OKTA | Okta, Inc. | 242.50 | +4.99% |
+| RBRK | Rubrik, Inc. | 149.42 | +3.96% |
+| FTNT | Fortinet, Inc. | 208.01 | +2.57% |
+| CSCO | Cisco Systems, Inc. | 134.95 | +2.08% |
+| PANW | Palo Alto Networks, Inc. | 507.71 | +1.52% |
+| CRWD | CrowdStrike Holdings, Inc. | 263.13 | +1.48% |
+| ZS | Zscaler, Inc. | 293.71 | +1.33% |
+| BBIO | BridgeBio Pharma, Inc. | 87.26 | +1.14% |
+| NET | Cloudflare, Inc. | 397.54 | +0.94% |
 
 ### Daily Visuals
 
