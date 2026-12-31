@@ -1,7 +1,7 @@
 # AI-Powered Real-Time Business Metrics Aggregator
 
 <!-- LAST_UPDATED_BADGE_START -->
-![Last Updated](https://img.shields.io/badge/Last%20Updated-2026--12--30%2013%3A07%20UTC-blue)
+![Last Updated](https://img.shields.io/badge/Last%20Updated-2026--12--31%2013%3A07%20UTC-blue)
 <!-- LAST_UPDATED_BADGE_END -->
 
 
@@ -146,27 +146,27 @@ This project demonstrates a full pipeline for ingesting, transforming, and analy
 <!-- DAILY_REPORT_START -->
 ## Daily Automated Market Summary
 
-- Last refresh (UTC): **2026-12-30 13:07:39**
-- Tickers tracked: **20**
-- Average change: **+1.05%**
-- Median change: **+0.89%**
-- Top gainer: **S (+5.02%)**
-- Top loser: **USO (-1.75%)**
+- Last refresh (UTC): **2026-12-31 13:07:35**
+- Tickers tracked: **17**
+- Average change: **+0.26%**
+- Median change: **-0.93%**
+- Top gainer: **BB (+11.66%)**
+- Top loser: **CRCL (-3.66%)**
 
 ### Top Movers
 
 | Symbol | Name | Price | Change % |
 |---|---|---:|---:|
-| S | SentinelOne, Inc. | 36.58 | +5.02% |
-| OKTA | Okta, Inc. | 242.50 | +4.99% |
-| RBRK | Rubrik, Inc. | 149.42 | +3.96% |
-| FTNT | Fortinet, Inc. | 208.01 | +2.57% |
-| CSCO | Cisco Systems, Inc. | 134.95 | +2.08% |
-| PANW | Palo Alto Networks, Inc. | 507.71 | +1.52% |
-| CRWD | CrowdStrike Holdings, Inc. | 263.13 | +1.48% |
-| ZS | Zscaler, Inc. | 293.71 | +1.33% |
-| BBIO | BridgeBio Pharma, Inc. | 87.26 | +1.14% |
-| NET | Cloudflare, Inc. | 397.54 | +0.94% |
+| BB | BlackBerry Limited | 14.46 | +11.66% |
+| BTC-USD | Bitcoin USD | 50887.00 | +4.37% |
+| ABT | Abbott Laboratories | 111.44 | +4.17% |
+| PLTR | Palantir Technologies Inc. | 212.92 | +2.11% |
+| IBIT | iShares Bitcoin Trust ETF | 27.30 | +0.70% |
+| MSTR | Strategy Inc | 62.42 | -0.30% |
+| COPX | Global X Copper Miners ETF | 58.60 | -0.45% |
+| XOM | ExxonMobil Holdings Corporation | 161.81 | -0.63% |
+| SCCO | Southern Copper Corporation | 139.60 | -0.93% |
+| HBM | Hudbay Minerals Inc. | 18.08 | -1.26% |
 
 ### Daily Visuals
 

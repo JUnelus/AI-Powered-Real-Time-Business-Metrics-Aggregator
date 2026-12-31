@@ -1,24 +1,24 @@
 {
   "status": "pass",
-  "checked_at": "2026-12-30T13:07:39.399909+00:00",
+  "checked_at": "2026-12-31T13:07:35.324175+00:00",
   "freshness_max_age_hours": 36,
-  "latest_market_time": "2026-12-30T12:52:38+00:00",
-  "data_age_hours": 0.25,
+  "latest_market_time": "2026-12-31T13:07:31+00:00",
+  "data_age_hours": 0.001,
   "numeric_columns": {
     "regularMarketPrice": {
       "null_ratio": 0.0,
       "row_count": 20
     },
     "regularMarketChangePercent": {
-      "null_ratio": 0.0,
+      "null_ratio": 0.15,
       "row_count": 20
     },
     "marketCap": {
-      "null_ratio": 0.45,
+      "null_ratio": 0.3,
       "row_count": 20
     }
   },
   "warnings": [
-    "Optional column 'marketCap' null ratio 45.00% exceeds 20%."
+    "Optional column 'marketCap' null ratio 30.00% exceeds 20%."
   ]
 }

@@ -1,16 +1,16 @@
 {
-  "tickers_tracked": 20,
-  "avg_change_pct": 1.04891735665,
-  "median_change_pct": 0.8856980000000001,
-  "gainers": 12,
-  "losers": 8,
+  "tickers_tracked": 17,
+  "avg_change_pct": 0.26053970588235287,
+  "median_change_pct": -0.92967,
+  "gainers": 5,
+  "losers": 12,
   "top_gainer": {
-    "symbol": "S",
-    "change_pct": 5.0244
+    "symbol": "BB",
+    "change_pct": 11.6602
   },
   "top_loser": {
-    "symbol": "USO",
-    "change_pct": -1.74907
+    "symbol": "CRCL",
+    "change_pct": -3.66422
   },
-  "generated_at": "2026-12-30T13:07:39.614607+00:00"
+  "generated_at": "2026-12-31T13:07:35.545079+00:00"
 }
