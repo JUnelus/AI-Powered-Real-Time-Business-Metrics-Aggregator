@@ -1,7 +1,7 @@
 # AI-Powered Real-Time Business Metrics Aggregator
 
 <!-- LAST_UPDATED_BADGE_START -->
-![Last Updated](https://img.shields.io/badge/Last%20Updated-2026--12--31%2013%3A07%20UTC-blue)
+![Last Updated](https://img.shields.io/badge/Last%20Updated-2027--01--01%2013%3A07%20UTC-blue)
 <!-- LAST_UPDATED_BADGE_END -->
 
 
@@ -146,27 +146,27 @@ This project demonstrates a full pipeline for ingesting, transforming, and analy
 <!-- DAILY_REPORT_START -->
 ## Daily Automated Market Summary
 
-- Last refresh (UTC): **2026-12-31 13:07:35**
-- Tickers tracked: **17**
-- Average change: **+0.26%**
-- Median change: **-0.93%**
-- Top gainer: **BB (+11.66%)**
-- Top loser: **CRCL (-3.66%)**
+- Last refresh (UTC): **2027-01-01 13:07:33**
+- Tickers tracked: **20**
+- Average change: **+38.00%**
+- Median change: **-0.88%**
+- Top gainer: **WNW (+763.35%)**
+- Top loser: **BTC-USD (-2.93%)**
 
 ### Top Movers
 
 | Symbol | Name | Price | Change % |
 |---|---|---:|---:|
-| BB | BlackBerry Limited | 14.46 | +11.66% |
-| BTC-USD | Bitcoin USD | 50887.00 | +4.37% |
-| ABT | Abbott Laboratories | 111.44 | +4.17% |
-| PLTR | Palantir Technologies Inc. | 212.92 | +2.11% |
-| IBIT | iShares Bitcoin Trust ETF | 27.30 | +0.70% |
-| MSTR | Strategy Inc | 62.42 | -0.30% |
-| COPX | Global X Copper Miners ETF | 58.60 | -0.45% |
-| XOM | ExxonMobil Holdings Corporation | 161.81 | -0.63% |
-| SCCO | Southern Copper Corporation | 139.60 | -0.93% |
-| HBM | Hudbay Minerals Inc. | 18.08 | -1.26% |
+| WNW | Meiwu Technology Company Limite | 5.25 | +763.35% |
+| SLS | SELLAS Life Sciences Group, Inc | 10.24 | +7.45% |
+| ^TNX | 10-Year Bond | 5.20 | +2.85% |
+| NIO | NIO Inc. | 2.53 | +1.20% |
+| ^GDAXI | DAX                           P | 26585.06 | +0.35% |
+| ^BSESN | S&P BSE SENSEX | 82228.83 | -0.02% |
+| EURUSD=X | USD/EUR | 0.95 | -0.12% |
+| JPY=X | USD/JPY | 162.55 | -0.12% |
+| ^NSEI | NIFTY 50 | 25275.50 | -0.14% |
+| SPYI | NEOS S&P 500 High Income ETF | 50.08 | -0.87% |
 
 ### Daily Visuals
 

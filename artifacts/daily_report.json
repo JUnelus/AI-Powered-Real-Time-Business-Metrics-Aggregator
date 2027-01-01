@@ -1,16 +1,16 @@
 {
-  "tickers_tracked": 17,
-  "avg_change_pct": 0.26053970588235287,
-  "median_change_pct": -0.92967,
+  "tickers_tracked": 20,
+  "avg_change_pct": 37.998290586799996,
+  "median_change_pct": -0.8775314000000001,
   "gainers": 5,
-  "losers": 12,
+  "losers": 15,
   "top_gainer": {
-    "symbol": "BB",
-    "change_pct": 11.6602
+    "symbol": "WNW",
+    "change_pct": 763.345
   },
   "top_loser": {
-    "symbol": "CRCL",
-    "change_pct": -3.66422
+    "symbol": "BTC-USD",
+    "change_pct": -2.9327638
   },
-  "generated_at": "2026-12-31T13:07:35.545079+00:00"
+  "generated_at": "2027-01-01T13:07:33.094341+00:00"
 }
